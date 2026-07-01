@@ -1,4 +1,4 @@
-# SLMP_Client
+# SLMP Client
 
 三菱電機製PLC（MELSEC）とSLMPプロトコル（3Eフレーム/TCP）で通信するためのArduinoライブラリです。
 
